@@ -1,0 +1,21 @@
+{
+  "Name": "DeGennaro_Children&Adolescents",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Luigi De Gennaro",
+    "Serena Scarpelli"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.22220701.v1",
+      "URL": "https://figshare.com/articles/dataset/DeGennaro_Children_Adolescents/22220701/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/DeGennaro_Children_Adolescents/22220701/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

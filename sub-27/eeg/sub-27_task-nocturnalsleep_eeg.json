@@ -1,0 +1,19 @@
+{
+  "TaskName": "Nocturnal sleep PSG",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 14937.996,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "n/a",
+  "EEGChannelCount": 28,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 2,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Complete polysomnography recording of one night of sleep at the Sleep Psychophysiology Laboratory (Sapienza University of Rome) in 30 children and adolescents aged 9-14, with and without developmental dyslexia; recordings started between 21:00 and 23:00 and ended after 10 h of sleep or at spontaneous awakening (ExperimentalDescription.txt of the record)."
+}
