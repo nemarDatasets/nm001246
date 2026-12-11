@@ -1,10 +1,56 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "DeGennaro_Children&Adolescents",
+  "description": "This dataset contains 30 full-night laboratory polysomnography and EEG recordings from children and adolescents aged 9-14 years, including participants with developmental dyslexia and age-matched controls. Recordings were sampled at 250 Hz across 32 channels and total about 200.8 hours. The data were contributed to the Dream EEG and Mentation (DREAM) database and converted to BIDS.",
+  "methods_description": "Full-night laboratory polysomnography with EEG (32 channels, 250 Hz) was recorded in EDF format during nocturnal sleep. Participants with developmental dyslexia were recruited at the Child and Adolescents Neuropsychiatric Unit of the Bambino Gesu Children's Hospital, and community controls were age-matched.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Luigi De Gennaro": {},
-    "Serena Scarpelli": {}
+    "Luigi De Gennaro": {
+      "orcid": "0000-0003-3613-6631",
+      "affiliations": [
+        {
+          "name": "Department of Psychology, Sapienza University of Rome, 00185 Rome, Italy"
+        },
+        {
+          "name": "IRCCS Fondazione Santa Lucia, 00179 Rome, Italy"
+        }
+      ]
+    },
+    "Serena Scarpelli": {
+      "orcid": "0000-0002-9260-7111",
+      "affiliations": [
+        {
+          "name": "IRCCS Fondazione Santa Lucia, 00179 Rome, Italy"
+        }
+      ]
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Dyslexia",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004410"
+    },
+    {
+      "term": "dreaming"
+    },
+    {
+      "term": "children and adolescents"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.22220701.v1",
@@ -20,16 +66,23 @@
       "identifier": "https://nemar.org/dataset/nm001246",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/brainsci11010073",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41467-025-61945-1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "DeGennaro_Children&Adolescents",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "9.40 GB (32 files)"
   ],
@@ -41,24 +94,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Polysomnographic EEG recordings of nocturnal sleep from 30 children and adolescents aged 9-14 years, including participants with developmental dyslexia and typically developing controls. Participants were screened for intelligence, reading ability, psychiatric comorbidities and sleep problems before the experimental night. The dataset is a BIDS conversion of a figshare release, with 30 EDF recordings totalling about 200 hours at 250 Hz.",
-  "methods_description": "Each participant underwent a full polysomnography (PSG) recording of nocturnal sleep. Screening included Raven's Matrices or WISC-IV, reading tests (MT-2, DDE-2), the Child Behavior Checklist and the Sleep Disturbance Scale for Children. Participants took no medication in the week before the experimental night. Recordings were converted to BIDS without altering the signals.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "polysomnography"
-    },
-    {
-      "term": "sleep"
-    },
-    {
-      "term": "developmental dyslexia"
-    },
-    {
-      "term": "children and adolescents"
-    }
-  ],
-  "source_hash": "17a918592416e383b7e418765722d3d3b4f3363ce99371373568185e79a42622"
+  "source_hash": "139e835c94dc5429103cd14ee2ed85a8fdb88cbeab03081f49822b8244b5329e"
 }
