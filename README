@@ -1,46 +1,20 @@
 # DeGennaro_Children&Adolescents
 
-## What this dataset is
+## Overview
+This BIDS `raw` dataset contains **30** full-night laboratory polysomnography and electroencephalography (`PSG+EEG`) EDF recordings (**200.79 hours** total header-measured duration; `250.0 Hz` sampling rate across `32` channels, `task-nocturnalsleep`) from **30** children and adolescents (aged 9-14 years; developmental dyslexia participants recruited at the Child and Adolescents Neuropsychiatric Unit of the Bambino Gesu Children's Hospital and age-matched community controls) contributed by Luigi De Gennaro and Serena Scarpelli (Sapienza University of Rome) to the **Dream EEG and Mentation (DREAM)** database.
 
-BIDS (raw) EEG dataset: DeGennaro_Children&Adolescents. This deposit contains 30 participant(s); 30 EEG recording(s); task(s): nocturnalsleep. Source record: https://figshare.com/articles/dataset/DeGennaro_Children_Adolescents/22220701/1.
-30 children and adolescents (9–14 years old) were involved in the study.Participants with developmental dyslexia were recruited at the Child and Adolescents Neuropsychiatric Unit of the Bambino Gesù Children’s Hospital, while control subjects were recruited through advertisements in the community.Before entering the study, all participants were assessed for intelligence, reading abilities, psychiatric and sleep comorbidities by means of a screening test battery.The absence of intellectual disabilities was assessed through Raven’s Matrices (colored or standard based on age) or Wechsler Intelligence Scale for Children Fourth Edition (WISC-IV): none of the participants had an IQ score below 85. For reading abilities, the text reading test (MT-2) and the word and non-word reading tests (DDE-2) were administered. In order to exclude the presence of psychiatric comorbidities and sleep problems, the Child Behavior Checklist (CBCL) and the Sleep Disturbance Scale for Children were filled out by parents. All participants were free of any medication for the week preceding the experimental night.Participants and their parents were informed about the procedure and the aims of the study and gav
+## Upstream Source Citation & Rights
+- **Upstream title**: DeGennaro_Children&Adolescents
+- **Upstream creators**: Luigi De Gennaro, Serena Scarpelli
+- **Pinned dataset release**: DOI `10.6084/m9.figshare.22220701.v1`, Version `1` (https://figshare.com/articles/dataset/DeGennaro_Children_Adolescents/22220701/1)
+- **Originating study publication**: Scarpelli, S. et al. (2021). *Sleep-Dependent Memory Consolidation and Dream Recall in Children and Adolescents*. Brain Sciences, 11(1), 73. https://doi.org/10.3390/brainsci11010073
+- **DREAM database publication**: Wong, W. et al. (2025). *A dream EEG and mentation database*. Nature Communications. https://doi.org/10.1038/s41467-025-61945-1
+- **License**: Creative Commons Attribution 4.0 International (`CC-BY-4.0`, registered in DataCite rights for `10.6084/m9.figshare.22220701.v1`)
 
-This BIDS dataset contains 30 recordings (30 EDF) from 30 subject labels, 200.8 h of data in total (measured from the file headers).
+## What Is Included vs. Omitted in This BIDS Conversion
+- **Converted**: All **30** nocturnal sleep PSG/EEG `.edf` recordings (`sub-*`, `task-nocturnalsleep`, `250.0 Hz`, `32` channels per recording) from the upstream `Data.zip` release, with 256-byte EDF header patient/recording/date fields anonymized (`01.01.85`), accompanied by BIDS channel/EEG JSON sidecars, `participants.tsv` (30 participant IDs), and `derivatives/neuralreport/` QC summary.
+- **Omitted**: Non-recording DREAM summary index spreadsheets (`Records.csv` / archive container `Data.zip`), available at the pinned Figshare Version 1 release (https://figshare.com/articles/dataset/DeGennaro_Children_Adolescents/22220701/1).
 
-
-## Citation and contact
-
-Luigi De Gennaro, Serena Scarpelli. "DeGennaro_Children&Adolescents". https://figshare.com/articles/dataset/DeGennaro_Children_Adolescents/22220701/1. This deposit is a signal-identical BIDS conversion of that release.
-
-## Source
-Upstream record: DeGennaro_Children&Adolescents, https://doi.org/10.6084/m9.figshare.22220701.v1 (CC-BY-4.0), retrieved 2026-12-06.
-
-## What was converted
-- Every EEG/physiological recording in EDF format found in the upstream record, one BIDS recording per upstream file. Subject (and, where present, session and run) labels come from the upstream file and folder names; the task label is explained below.
-- EDF/BDF files are copied unmodified (no filtering, resampling or channel removal); only the header date, patient and recording fields were anonymised.
-- The file names carry no task name; the task label `sleep` was taken from the upstream record text (the upstream record description names the paradigm 'PSG' ("...r participation in the study underwent a complete PSG recording of a nocturnal sleep, performed at the..."); no file or folder name carries a task name).
-- The file names of this upstream record do not carry subject or task labels. Subject, session, task, run and acquisition labels were assigned file by file by reading the upstream record, its documentation files and its publication; 30 subject labels result.
-
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: everything in the 1 upstream archive(s) other than the recording files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 250.0 Hz.
-
-## Licence and ethics status (2026-12-06)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
-
-## At a glance
-
-- 30 participant(s); 30 EEG recording(s); task(s): nocturnalsleep; device (sidecar): n/a; sampling 250.0 Hz (conversion is signal-identical; details in Conversion above).
-
-## Licence basis
-
-The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.22220701.v1.
-
-## Ethics
-
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+## Ethics Approvals
+- **Originating Sapienza University of Rome study (`10.3390/brainsci11010073`)**: "The study has been approved by the Institutional Review Board of the Department of Psychology (#0001266) and was conducted in accordance with the Declaration of Helsinki."
+- **DREAM database project (`10.1038/s41467-025-61945-1`)**: "The Dream EEG and Mentation database project was approved by the Monash University Human Research Ethics Committee (Project ID 31269)."
