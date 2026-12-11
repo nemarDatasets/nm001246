@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `DeGennaro_Children&Adolescents`.
+Automated signal quality and feasibility summary for `Nocturnal Sleep Polysomnography and EEG in Children and Adolescents (DREAM De Gennaro Dataset)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

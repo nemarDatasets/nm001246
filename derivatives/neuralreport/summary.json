@@ -1,8 +1,8 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-06T10:27:10+00:00",
-  "dataset_id": "bids",
-  "dataset_title": "DeGennaro_Children&Adolescents",
+  "dataset_id": "nm001246",
+  "dataset_title": "Nocturnal Sleep Polysomnography and EEG in Children and Adolescents (DREAM De Gennaro Dataset)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

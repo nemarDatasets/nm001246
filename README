@@ -1,10 +1,10 @@
-# DeGennaro_Children&Adolescents
+# Nocturnal Sleep Polysomnography and EEG in Children and Adolescents (DREAM De Gennaro Dataset)
 
 ## Overview
 This BIDS `raw` dataset contains **30** full-night laboratory polysomnography and electroencephalography (`PSG+EEG`) EDF recordings (**200.79 hours** total header-measured duration; `250.0 Hz` sampling rate across `32` channels, `task-nocturnalsleep`) from **30** children and adolescents (aged 9-14 years; developmental dyslexia participants recruited at the Child and Adolescents Neuropsychiatric Unit of the Bambino Gesu Children's Hospital and age-matched community controls) contributed by Luigi De Gennaro and Serena Scarpelli (Sapienza University of Rome) to the **Dream EEG and Mentation (DREAM)** database.
 
 ## Upstream Source Citation & Rights
-- **Upstream title**: DeGennaro_Children&Adolescents
+- **Upstream title (Figshare v1 registry string)**: `DeGennaro_Children&Adolescents` (expanded in BIDS `Name` to state modality, setting/task, and study population)
 - **Upstream creators**: Luigi De Gennaro, Serena Scarpelli
 - **Pinned dataset release**: DOI `10.6084/m9.figshare.22220701.v1`, Version `1` (https://figshare.com/articles/dataset/DeGennaro_Children_Adolescents/22220701/1)
 - **Originating study publication**: Scarpelli, S. et al. (2021). *Sleep-Dependent Memory Consolidation and Dream Recall in Children and Adolescents*. Brain Sciences, 11(1), 73. https://doi.org/10.3390/brainsci11010073

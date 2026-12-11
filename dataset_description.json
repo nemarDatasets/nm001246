@@ -1,5 +1,5 @@
 {
-  "Name": "DeGennaro_Children&Adolescents",
+  "Name": "Nocturnal Sleep Polysomnography and EEG in Children and Adolescents (DREAM De Gennaro Dataset)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -19,8 +19,8 @@
     "https://doi.org/10.1038/s41467-025-61945-1",
     "https://figshare.com/articles/dataset/DeGennaro_Children_Adolescents/22220701/1"
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite Scarpelli, S. et al. (2021, Brain Sciences, https://doi.org/10.3390/brainsci11010073), Wong, W. et al. (2025, Nature Communications, https://doi.org/10.1038/s41467-025-61945-1), and the Figshare Version 1 dataset release (https://doi.org/10.6084/m9.figshare.22220701.v1).",
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the Figshare Version 1 dataset \"DeGennaro_Children&Adolescents\" (https://doi.org/10.6084/m9.figshare.22220701.v1, Version 1), Scarpelli, S. et al. (2021, Brain Sciences, https://doi.org/10.3390/brainsci11010073), and Wong, W. et al. (2025, Nature Communications, https://doi.org/10.1038/s41467-025-61945-1).",
   "EthicsApprovals": [
     "The study has been approved by the Institutional Review Board of the Department of Psychology (#0001266) and was conducted in accordance with the Declaration of Helsinki.",
     "The Dream EEG and Mentation database project was approved by the Monash University Human Research Ethics Committee (Project ID 31269)."
