@@ -24,5 +24,6 @@
   "EthicsApprovals": [
     "The study has been approved by the Institutional Review Board of the Department of Psychology (#0001266) and was conducted in accordance with the Declaration of Helsinki.",
     "The Dream EEG and Mentation database project was approved by the Monash University Human Research Ethics Committee (Project ID 31269)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001246"
 }
