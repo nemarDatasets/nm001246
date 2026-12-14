@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Nocturnal Sleep Polysomnography and EEG in Children and Adolescents (DREAM De Gennaro Dataset)",
-  "description": "This dataset contains 30 full-night laboratory polysomnography and EEG recordings from children and adolescents aged 9-14 years, including participants with developmental dyslexia and age-matched controls. The recordings were sampled at 250 Hz across 32 channels and contributed by Sapienza University of Rome to the Dream EEG and Mentation (DREAM) database. They support research on sleep physiology, sleep-dependent memory consolidation and dreaming in development.",
-  "methods_description": "Full-night laboratory polysomnography with EEG was recorded in EDF format at 250 Hz across 32 channels. Participants were children with developmental dyslexia recruited at the Bambino Gesu Children's Hospital and age-matched community controls. The recordings were converted to BIDS with anonymized EDF headers.",
+  "description": "This dataset contains 30 full-night laboratory polysomnography and EEG recordings from children and adolescents aged 9-14 years, including participants with developmental dyslexia and age-matched controls. Recordings were sampled at 250 Hz across 32 channels. The data were contributed by the De Gennaro laboratory at Sapienza University of Rome to the Dream EEG and Mentation (DREAM) database and converted to BIDS.",
+  "methods_description": "Full-night laboratory polysomnography with EEG was recorded at 250 Hz on 32 channels and stored as EDF files. Participants with developmental dyslexia were recruited at the Child and Adolescents Neuropsychiatric Unit of the Bambino Gesu Children's Hospital, and age-matched community controls were also recruited. EDF header patient and date fields were anonymized during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -45,10 +45,23 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004410"
     },
     {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011188"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "children and adolescents"
     },
     {
-      "term": "dreaming"
+      "term": "developmental dyslexia"
+    },
+    {
+      "term": "pediatric sleep"
     }
   ],
   "related_identifiers": [
@@ -70,7 +83,7 @@
     {
       "identifier": "10.3390/brainsci11010073",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.1038/s41467-025-61945-1",
@@ -94,5 +107,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a038bf5d7f43f776ed1e31e7f19536ed700ee64ef22aabe1ce68f4409484a2e0"
+  "source_hash": "6e8af48133558702d386084e2ad27e78b9bb1bc9cccba92a75ef6db0808af2cf"
 }
